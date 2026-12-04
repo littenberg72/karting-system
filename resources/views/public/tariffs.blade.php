@@ -17,10 +17,6 @@
 				@forelse($tariffs as $i => $tariff)
 					<div class="col-md-4">
 						<article class="price-card h-100">
-							<div class="placeholder placeholder-tariff">
-								<span>ФОТО · 800 × 480</span>
-							</div>
-
 							<div class="eyebrow mt-4">SESSION 0{{ $i + 1 }}</div>
 							<h3>{{ $tariff->name }}</h3>
 							<p>{{ $tariff->description }}</p>

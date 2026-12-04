@@ -37,7 +37,7 @@
 			<div class="feature-grid">
 				<div class="feature-card feature-wide">
 					<div class="placeholder placeholder-card">
-						<span>ФОТО ТРАССЫ · 1200 × 700</span>
+						<img src="{{ asset('assets/png/Karting.jpeg') }}" alt="" style="max-width: 1200px; max-height: 700px;">
 					</div>
 					<div class="feature-caption">
 						<b>01</b>
@@ -50,7 +50,7 @@
 
 				<div class="feature-card">
 					<div class="placeholder placeholder-card">
-						<span>ФОТО КАРТА · 800 × 700</span>
+						<img src="{{ asset('assets/png/gonka.jpg') }}" alt="" style="max-width: 800px; max-height: 700px;">
 					</div>
 					<div class="feature-caption">
 						<b>02</b>
@@ -63,7 +63,7 @@
 
 				<div class="feature-card">
 					<div class="placeholder placeholder-card">
-						<span>ФОТО ГОНОК · 800 × 700</span>
+						<img src="{{ asset('assets/png/BLOG_Karting.jpg') }}" alt="" style="max-width: 800px; max-height: 700px;">
 					</div>
 					<div class="feature-caption">
 						<b>03</b>
